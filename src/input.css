@@ -1,0 +1,8 @@
+/* 1. 테일윈드의 기본 엔진들을 불러옵니다 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 2. 형준님이 작성한 기존 CSS 파일을 여기서 합칩니다! */
+/* (경로: 현재 폴더 안의 css 폴더 안의 index.css) */
+@import "./css/index.css";
